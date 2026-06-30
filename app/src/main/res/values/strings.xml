@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="app_name">MediaPlayerExample2</string>
+    <string name="media_player">Media Player</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+
+</resources>
